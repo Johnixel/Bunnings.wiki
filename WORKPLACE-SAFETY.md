@@ -74,7 +74,7 @@ box or package.
 or alternatively insert the blade of the bat-knife and continue
 until the cut is complete.
 
-#ROLL CAGES
+# ROLL CAGES
 Adhere to correct manual handling principles when loading/unloading stock and
 moving the roll cage.
 * Use both sides of cage for loading/unloading to prevent over reaching.
