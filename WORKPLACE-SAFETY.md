@@ -9,25 +9,18 @@
 * Ladders with yellow handle – the ladder is to be left with the brakes engaged via the handle position.
 * Ladders with a pedal brake – the ladder is to be left with the brake engaged via the pedal in the raised position.
 * Only one person may be on the ladder at any one time.
-* Only approved platform ladders are to be used. Extension ladders must not be used for any task.
 * Make sure the ladder has been placed on a level surface.
 * Ensure ladders are not placed where it could be hit by opening doors or blocking walkways or exits.
-* Before climbing the ladder ensure that the brakes are properly applied and if it has stabilisers that these are fully extended.
+* Before climbing the ladder ensure that the stabilizers are fully extended (if there are any).
 * Make sure others (e.g. team members, customers) aren’t standing next to or underneath the ladder whilst retrieving or placing products into the racking.
 ### Retractable barriers
 * Must be used in the immediate bay when working hand stock at
 height.
 * Should be attached to the bay uprights or roll cages where there is no upright.
-* Barriers and “Caution Do Not Enter” signs are to be stored on the ladder. There should be 4 barriers and 2 signs available at all times.
 * Where stock is at risk of falling into an adjacent aisle (e.g. no physical barrier present), barricade the immediate bay being worked and the adjacent bay in the next aisle. There is no requirement for the entire aisle to be blocked off.
-* For products that are ‘big, bulky and heavy’, consider using a WAVE instead. Do not attempt to lift and walk these items down the ladder stairs.
-* When not in use always ensure that the top platform of the ladder is kept clear of stock and rubbish.
-* Both feet must remain on the ladder at all times. Don’t climb or
-lean against any wall joists or beams.
-* When ascending or descending a ladder you must be facing the ladder and have three limbs in contact with the ladder at all times.
+* Both feet must remain on the ladder at all times. Don’t climb or lean against any wall joists or beams.
 * Do not over reach when using a ladder - ensure your body is centred within the ladder.
-* Abide by manufacturer’s instructions in regards to the use and Safe Working Limit (SWL) of the ladder, safety gate (if fitted) and parcel shelves (if fitted).
-* Metal ladders must not be used in the vicinity of live electrical equipment. Use only fibreglass ladders, designed for this work, in this area (e.g. the lighting display aisles).
+* Metal ladders must not be used in the vicinity of live electrical equipment. Use only fibreglass ladders, designed for this work, in this area.
 * Ensure that “Team Member Use Only” signage is displayed (i.e. sticker).
 
 # HANDLING LPG EXCHANGE CYLINDERS
@@ -44,14 +37,6 @@ top of the neck and brace with other hand at its base
 * Place empty or returned cylinders on the ground next to the
 cage
 * If using a trolley, position it as close as possible to the cage
-* Unlock and open cage door and position yourself close to the
-cage to avoid ‘over reaching’ and ‘awkward postures’
-* Clasping the handle, drag/slide the cylinder to the front of the
-cage before lifting it onto the ground. Always remove a new
-cylinder from the closest side
-* Lift returned cylinder by handle and brace with other hand at its
-base then load into available space in cage
-* Close and lock cage
 * Take new cylinder to customer’s vehicle if requested
 
 `Note: Ensure that the returned cylinder is not damaged and that the`
@@ -60,42 +45,9 @@ base then load into available space in cage
 
 # SAFETY KNIVES
 ## BEFORE YOU START
-* Please review the Cutting Tools Guide BSAFE Topic ID 5800
 * Check that the knives are in good condition, not damaged and the blade is not covered in sticky tape/residue
 * Always keep body parts clear of the blade and always cut away from yourself
 * Whilst wearing two gloves is preferable, a minimum of one glove must be worn on the non-cutting tool holding hand
-* Use a proper sharps container to dispose of used blades
-
-## TIPS TO FOLLOW TO STAY SAFE
-**Retractable Knife**
-Retractable knife __CAN__ be used to cut:
-* Cardboard
-* Carpet, vinyl, rubber, synthetic turf
-* Fly screen
-**__DO NOT__** use the retractable knife to cut:
-* Strapping
-* Wrapping
-* Cable Ties
-* Tape
-__Using the knife__
-* Place thumb on slider and push until blade is exposed.
-* Insert the blade into the material e.g. cardboard, release
-the slider, and begin the cut moving away from the body.
-* The spring-loaded blade will automatically retract once the
-cut is complete. Do not wiggle the blade from side to side or
-stab the item being cut, as this may result in the blade breaking.
-* Ensure that you keep the blade straight when cutting
-* Repeat above process when continuing with another cut.
-`Note: The blade must be fully engaged into the box or item being`
-`cut, in order for it to retract at the completion of the cut.`
-__Changing the blade__
-Step 1: Push the red button on the side of the knife to
-‘change’
-Step 2: Place thumb on slider and push until blade is exposed
-Step 3: Carefully grab the blade and pull it out
-Step 4: Keep slider extended & insert new blade till it stops
-Step 5: Release slider and blade will fully retract
-Step 6: Push red button back to ‘work’
 
 ## Bat Knife
 Bat Knives **__CAN__** be used to cut:
@@ -121,3 +73,13 @@ box or package.
 * Continue to use the bat wing to perforate the length of the tape,
 or alternatively insert the blade of the bat-knife and continue
 until the cut is complete.
+
+#ROLL CAGES
+Adhere to correct manual handling principles when loading/unloading stock and
+moving the roll cage.
+* Use both sides of cage for loading/unloading to prevent over reaching.
+* Butane roll cage (where available) to be used only for Butane.
+* To prevent entanglement - ensure long hair is tied back and any hanging jewellery is removed
+
+
+_THIS IS PROPERTY OF BUNNINGS AUSTRALIA. YOU ARE READING THIS INFORMATION FOR THE PURPOSES OF ROLEPLAY AND NONE OTHER._
